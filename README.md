@@ -3,8 +3,8 @@
 বাংলা, Banglish ও ইংরেজি ভয়েস অ্যাসিস্ট্যান্ট **JARVIS** Android অ্যাপ — নতুন **Girlfriend Mode (গার্লফ্রেন্ড মোড)** সহ!
 
 ## 📥 ডাউনলোড
-- **[JARVIS-Girlfriend-Mod.apk (v2.0) ডাউনলোড করুন](https://github.com/ghoshrounak840-afk/jarvis-girlfriend-mod-apk/releases/download/v2.0/JARVIS-Girlfriend-Mod.apk)**
-- সব রিলিজ দেখুন: [Releases পেজ](https://github.com/ghoshrounak840-afk/jarvis-girlfriend-mod-apk/releases/latest)
+- **[JARVIS-Girlfriend-Mod.apk (v2.0 · 185 KB) ডাউনলোড করুন](https://github.com/ghoshrounak840-afk/jarvis-girlfriend-mod-apk/raw/main/releases/JARVIS-Girlfriend-Mod.apk)**
+- রিলিজ পেজ: [v2.0 Release](https://github.com/ghoshrounak840-afk/jarvis-girlfriend-mod-apk/releases/tag/v2.0)
 
 ## ✨ প্রধান ফিচারসমূহ
 - **💖 Girlfriend Mode (গার্লফ্রেন্ড মোড):** মিষ্টি, যত্নশীল ও রোমান্টিক বাংলা-Banglish-English কথোপকথন (`Tomake bhalobashi`, `Miss korchi`, `Ki korcho?`, `Kheyecho?`, `Mon kharap lagche`, `Ekta shayari bolo`, `Hug dao`, `Good morning/night` ইত্যাদি)।
